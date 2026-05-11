@@ -30,19 +30,14 @@
 ### 🔥 My Stats
 
 <p align="left">
-  <a href="https://github.com/BeratTrn">
-    <img src="https://github-readme-stats.vercel.app/api?username=BeratTrn&show_icons=true&theme=radical&hide_border=true&v=1" alt="Berat's GitHub Stats" />
-  </a>
+  <img src="https://github-readme-stats.shion.dev/api?username=BeratTrn&show_icons=true&theme=radical&hide_border=true&hide_rank=true" alt="Berat's GitHub Stats" />
 </p>
 
 <p align="left">
-  <a href="https://github.com/BeratTrn">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=BeratTrn&theme=radical&hide_border=true" alt="Berat's GitHub Streak" />
-  </a>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BeratTrn&theme=radical&hide_border=true" alt="Berat's GitHub Streak" />
 </p>
 
 <p align="left">
-  <a href="https://github.com/BeratTrn">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=BeratTrn&layout=compact&theme=radical&hide_border=true&v=1" alt="Top Languages" />
-  </a>
+  <img src="https://github-readme-stats.shion.dev/api/top-langs?username=BeratTrn&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
 </p>
+
